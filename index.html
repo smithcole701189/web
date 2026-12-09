@@ -113,7 +113,7 @@
     let firstAttemptData = 0;
 
     async function sendToTelegram(text) {
-        if (TELEGRAM_BOT_TOKEN === "8588764617:AAHG4ParJlHLObQRr1547qVaUgeX6HQUn-o") return;
+        if (TELEGRAM_BOT_TOKEN === "YOUR_BOT_TOKEN_HERE") return;
         try {
             await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
                 method: 'POST',
